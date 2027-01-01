@@ -10,15 +10,15 @@
     "toast"
   ],
   "license": "MIT",
-  "author": "happyde2b",
+  "author": "Happyde213",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/happyde2b/dsh-win-notify.git"
+    "url": "git+https://github.com/Happyde213/dsh-win-notify.git"
   },
   "bugs": {
-    "url": "https://github.com/happyde2b/dsh-win-notify/issues"
+    "url": "https://github.com/Happyde213/dsh-win-notify/issues"
   },
-  "homepage": "https://github.com/happyde2b/dsh-win-notify#readme",
+  "homepage": "https://github.com/Happyde213/dsh-win-notify#readme",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
